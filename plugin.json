@@ -1,0 +1,13 @@
+{
+  "name": "abyssal-bioluminescence",
+  "displayName": "Abyssal Bioluminescence",
+  "description": "Deep-sea bioluminescent dark theme with aqua, coral-pink, and violet accents, paired with CSS-animated SVG wallpapers of glowing swimming jellyfish, swaying caustic rays, and drifting marine snow.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "VARUN1128",
+    "url": "https://github.com/VARUN1128"
+  },
+  "homepage": "https://github.com/VARUN1128/abyssal-bioluminescence",
+  "repository": "https://github.com/VARUN1128/abyssal-bioluminescence"
+}

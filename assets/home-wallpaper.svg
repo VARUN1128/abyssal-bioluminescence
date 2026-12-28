@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep-sea background gradient -->
+    <linearGradient id="abyssBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#041229" />
+      <stop offset="32%" stop-color="#051126" />
+      <stop offset="68%" stop-color="#060f20" />
+      <stop offset="100%" stop-color="#060d1a" />
+    </linearGradient>
+
+    <!-- Atmospheric bioluminescent blooms -->
+    <radialGradient id="bloomAqua" cx="18%" cy="20%" r="36%">
+      <stop offset="0%" stop-color="#26e6d8" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#26e6d8" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bloomViolet" cx="82%" cy="16%" r="38%">
+      <stop offset="0%" stop-color="#9d6bff" stop-opacity="0.13" />
+      <stop offset="58%" stop-color="#7c3aed" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bloomCoral" cx="76%" cy="46%" r="28%">
+      <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.11" />
+      <stop offset="65%" stop-color="#ff6b9d" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Caustic ray gradients -->
+    <linearGradient id="rayAqua" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52f5ea" stop-opacity="0.15" />
+      <stop offset="48%" stop-color="#26e6d8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#26e6d8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rayViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c49bff" stop-opacity="0.13" />
+      <stop offset="52%" stop-color="#9d6bff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#9d6bff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Jellyfish halo glows -->
+    <radialGradient id="haloAqua" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#26e6d8" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#26e6d8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="haloCoral" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#ff75b5" stop-opacity="0.32" />
+      <stop offset="45%" stop-color="#c49bff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="haloViolet" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#b48eff" stop-opacity="0.32" />
+      <stop offset="48%" stop-color="#26e6d8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#060d1a" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Jellyfish bell gradients -->
+    <linearGradient id="bellAqua" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a8fff8" stop-opacity="0.82" />
+      <stop offset="48%" stop-color="#26e6d8" stop-opacity="0.46" />
+      <stop offset="88%" stop-color="#8b5cf6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#26e6d8" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="bellCoral" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffc1de" stop-opacity="0.82" />
+      <stop offset="48%" stop-color="#ff75b5" stop-opacity="0.46" />
+      <stop offset="88%" stop-color="#9d6bff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ff75b5" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="bellViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3d1ff" stop-opacity="0.76" />
+      <stop offset="48%" stop-color="#b48eff" stop-opacity="0.44" />
+      <stop offset="88%" stop-color="#26e6d8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#b48eff" stop-opacity="0.07" />
+    </linearGradient>
+
+    <!-- Tentacle gradients -->
+    <linearGradient id="tentAqua" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5ef2e8" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#b48eff" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#26e6d8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="tentCoral" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff99cb" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#c49bff" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ff75b5" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="tentViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4baff" stop-opacity="0.7" />
+      <stop offset="55%" stop-color="#26e6d8" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#b48eff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Inner cores -->
+    <radialGradient id="corePink" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#ffb8db" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#ff75b5" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#ff75b5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coreAqua" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#b8fff9" stop-opacity="0.86" />
+      <stop offset="55%" stop-color="#26e6d8" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#26e6d8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style><![CDATA[
+    .ray {
+      transform-box: fill-box;
+      transform-origin: top center;
+    }
+    .ray-1 { animation: causticSwayA 16s ease-in-out infinite alternate; }
+    .ray-2 { animation: causticSwayB 20s ease-in-out -4s infinite alternate; }
+    .ray-3 { animation: causticSwayA 18s ease-in-out -8s infinite alternate; }
+    .ray-4 { animation: causticSwayB 22s ease-in-out -2s infinite alternate; }
+    .ray-5 { animation: causticSwayA 15s ease-in-out -6s infinite alternate; }
+    .ray-6 { animation: causticSwayB 19s ease-in-out -10s infinite alternate; }
+    .ray-7 { animation: causticSwayA 21s ease-in-out -3s infinite alternate; }
+    .ray-8 { animation: causticSwayB 17s ease-in-out -7s infinite alternate; }
+
+    @keyframes causticSwayA {
+      0% { transform: rotate(-2.8deg) scaleX(0.95); opacity: 0.62; }
+      50% { opacity: 1; }
+      100% { transform: rotate(2.6deg) scaleX(1.06); opacity: 0.7; }
+    }
+    @keyframes causticSwayB {
+      0% { transform: rotate(2.4deg) scaleX(1.04); opacity: 0.55; }
+      50% { opacity: 0.92; }
+      100% { transform: rotate(-2.6deg) scaleX(0.94); opacity: 0.68; }
+    }
+
+    .swim-1 { animation: swimDriftA 24s ease-in-out infinite alternate; }
+    .swim-2 { animation: swimDriftB 28s ease-in-out -6s infinite alternate; }
+    .swim-3 { animation: swimDriftC 22s ease-in-out -10s infinite alternate; }
+    .swim-4 { animation: swimDriftA 26s ease-in-out -14s infinite alternate; }
+    .swim-5 { animation: swimDriftB 20s ease-in-out -3s infinite alternate; }
+    .swim-6 { animation: swimDriftC 25s ease-in-out -8s infinite alternate; }
+
+    @keyframes swimDriftA {
+      0% { transform: translate(0px, 16px) rotate(-7deg); }
+      50% { transform: translate(18px, -14px) rotate(-3deg); }
+      100% { transform: translate(-8px, -30px) rotate(-8deg); }
+    }
+    @keyframes swimDriftB {
+      0% { transform: translate(0px, 18px) rotate(8deg); }
+      50% { transform: translate(-18px, -12px) rotate(4deg); }
+      100% { transform: translate(10px, -28px) rotate(9deg); }
+    }
+    @keyframes swimDriftC {
+      0% { transform: translate(-10px, 12px) rotate(-4deg); }
+      100% { transform: translate(14px, -24px) rotate(4deg); }
+    }
+
+    .bell {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+    }
+    .bell-a { animation: bellPulse 5.2s ease-in-out infinite; }
+    .bell-b { animation: bellPulse 6.1s ease-in-out -1.8s infinite; }
+    .bell-c { animation: bellPulse 4.6s ease-in-out -3.1s infinite; }
+
+    @keyframes bellPulse {
+      0%, 100% { transform: scaleX(1.06) scaleY(0.92); }
+      38% { transform: scaleX(0.94) scaleY(1.07); }
+      68% { transform: scaleX(1.02) scaleY(0.97); }
+    }
+
+    .tent {
+      transform-box: fill-box;
+      transform-origin: center top;
+    }
+    .tent-a { animation: tentSway 5.2s ease-in-out -0.6s infinite; }
+    .tent-b { animation: tentSway 6.1s ease-in-out -2.4s infinite; }
+    .tent-c { animation: tentSway 4.6s ease-in-out -3.7s infinite; }
+
+    @keyframes tentSway {
+      0%, 100% { transform: scaleY(0.96) skewX(-2deg); opacity: 0.85; }
+      45% { transform: scaleY(1.07) skewX(2.4deg); opacity: 1; }
+      75% { transform: scaleY(0.99) skewX(-1.2deg); opacity: 0.9; }
+    }
+
+    .snow-1 { animation: snowFloatA 22s linear infinite; }
+    .snow-2 { animation: snowFloatB 30s linear -8s infinite; }
+    .snow-3 { animation: snowFloatC 38s linear -16s infinite; }
+
+    @keyframes snowFloatA {
+      0% { transform: translate(0px, 40px); opacity: 0.25; }
+      25% { opacity: 0.85; }
+      50% { transform: translate(18px, -12px); opacity: 0.65; }
+      75% { opacity: 0.9; }
+      100% { transform: translate(-6px, -64px); opacity: 0.2; }
+    }
+    @keyframes snowFloatB {
+      0% { transform: translate(0px, 32px); opacity: 0.2; }
+      35% { opacity: 0.78; }
+      70% { opacity: 0.55; }
+      100% { transform: translate(-20px, -54px); opacity: 0.18; }
+    }
+    @keyframes snowFloatC {
+      0% { transform: translate(8px, 24px); opacity: 0.3; }
+      50% { transform: translate(-12px, -16px); opacity: 0.72; }
+      100% { transform: translate(10px, -48px); opacity: 0.22; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Abyssal base & ambient glows -->
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#abyssBg)" />
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bloomAqua)" />
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bloomViolet)" />
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bloomCoral)" />
+
+  <!-- Swaying caustic light rays from the surface -->
+  <g>
+    <polygon class="ray ray-1" points="60,-40 165,-40 310,640 110,640" fill="url(#rayAqua)" />
+    <polygon class="ray ray-2" points="210,-40 300,-40 460,590 270,590" fill="url(#rayViolet)" />
+    <polygon class="ray ray-3" points="390,-40 500,-40 620,520 420,520" fill="url(#rayAqua)" />
+    <polygon class="ray ray-4" points="640,-40 735,-40 810,430 620,430" fill="url(#rayViolet)" />
+    <polygon class="ray ray-5" points="860,-40 970,-40 1010,460 830,460" fill="url(#rayAqua)" />
+    <polygon class="ray ray-6" points="1090,-40 1190,-40 1070,610 920,610" fill="url(#rayViolet)" />
+    <polygon class="ray ray-7" points="1270,-40 1385,-40 1230,680 1050,680" fill="url(#rayAqua)" />
+    <polygon class="ray ray-8" points="1450,-40 1565,-40 1440,650 1270,650" fill="url(#rayViolet)" />
+  </g>
+
+  <!-- Jellyfish 1: Hero Aqua-Violet (Upper Left) -->
+  <g transform="translate(230, 290) scale(1.18)">
+    <g class="swim-1">
+      <circle cx="0" cy="0" r="135" fill="url(#haloAqua)" />
+      <g class="tent tent-a">
+        <path d="M-38 20 C-48 56, -24 88, -42 132 C-52 156, -34 178, -40 198" fill="none" stroke="url(#tentAqua)" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M-18 24 C-26 62, -6 96, -20 146 C-28 172, -12 196, -18 218" fill="none" stroke="url(#tentCoral)" stroke-width="3.2" stroke-linecap="round" />
+        <path d="M0 26 C-8 66, 12 104, -2 154 C-10 182, 8 204, 2 228" fill="none" stroke="url(#tentAqua)" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M19 24 C29 60, 8 98, 22 146 C30 172, 14 196, 20 218" fill="none" stroke="url(#tentCoral)" stroke-width="3" stroke-linecap="round" />
+        <path d="M39 20 C49 54, 26 90, 44 134 C52 158, 36 178, 42 198" fill="none" stroke="url(#tentViolet)" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M-50 16 C-62 58, -42 98, -56 154" fill="none" stroke="url(#tentAqua)" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M50 16 C64 56, 44 96, 58 152" fill="none" stroke="url(#tentViolet)" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-a">
+        <path d="M-64 16 C-64 -38, -36 -60, 0 -60 C36 -60, 64 -38, 64 16 C54 25, 42 18, 32 24 C21 30, 11 20, 0 26 C-11 20, -21 30, -32 24 C-42 18, -54 25, -64 16 Z" fill="url(#bellAqua)" stroke="#9afff6" stroke-width="1.3" stroke-opacity="0.72" />
+        <ellipse cx="0" cy="-10" rx="28" ry="20" fill="url(#corePink)" />
+        <path d="M-40 -6 C-34 -32, -18 -46, 0 -46 C18 -46, 34 -32, 40 -6" fill="none" stroke="#c8fffb" stroke-width="1.1" stroke-opacity="0.4" />
+        <path d="M-20 4 C-16 -22, -8 -40, 0 -48 C8 -40, 16 -22, 20 4" fill="none" stroke="#ffb3d9" stroke-width="1.1" stroke-opacity="0.42" />
+        <path d="M-44 -14 C-40 -34, -22 -48, -2 -50" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-opacity="0.52" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Jellyfish 2: Hero Coral-Pink (Upper Right) -->
+  <g transform="translate(1350, 260) scale(1.08)">
+    <g class="swim-2">
+      <circle cx="0" cy="0" r="128" fill="url(#haloCoral)" />
+      <g class="tent tent-b">
+        <path d="M-36 18 C-46 54, -22 86, -38 128 C-46 152, -30 172, -36 192" fill="none" stroke="url(#tentCoral)" stroke-width="2.1" stroke-linecap="round" />
+        <path d="M-16 22 C-24 58, -4 94, -18 140 C-26 164, -10 188, -16 210" fill="none" stroke="url(#tentViolet)" stroke-width="3" stroke-linecap="round" />
+        <path d="M2 24 C-6 62, 14 98, 0 148 C-8 176, 8 198, 2 220" fill="none" stroke="url(#tentCoral)" stroke-width="3.4" stroke-linecap="round" />
+        <path d="M20 22 C30 56, 10 92, 24 138 C32 162, 16 184, 22 204" fill="none" stroke="url(#tentAqua)" stroke-width="2.6" stroke-linecap="round" />
+        <path d="M38 18 C48 52, 26 84, 42 126" fill="none" stroke="url(#tentCoral)" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M-48 14 C-58 50, -40 90, -52 142" fill="none" stroke="url(#tentViolet)" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-b">
+        <path d="M-60 15 C-60 -36, -34 -56, 0 -56 C34 -56, 60 -36, 60 15 C50 23, 38 17, 28 22 C18 27, 10 19, 0 24 C-10 19, -18 27, -28 22 C-38 17, -50 23, -60 15 Z" fill="url(#bellCoral)" stroke="#ffc7e2" stroke-width="1.3" stroke-opacity="0.7" />
+        <ellipse cx="0" cy="-9" rx="25" ry="18" fill="url(#coreAqua)" />
+        <path d="M-36 -5 C-30 -28, -16 -42, 0 -42 C16 -42, 30 -28, 36 -5" fill="none" stroke="#ffd8eb" stroke-width="1.1" stroke-opacity="0.38" />
+        <path d="M-40 -12 C-36 -30, -20 -44, -2 -46" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.48" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Jellyfish 3: Distant Violet Medusa (Upper Mid-Left) -->
+  <g transform="translate(500, 165) scale(0.56)" opacity="0.78">
+    <g class="swim-3">
+      <circle cx="0" cy="0" r="115" fill="url(#haloViolet)" />
+      <g class="tent tent-c">
+        <path d="M-28 18 C-38 50, -16 82, -32 126" fill="none" stroke="url(#tentViolet)" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M0 22 C-8 56, 12 92, -2 140" fill="none" stroke="url(#tentAqua)" stroke-width="3" stroke-linecap="round" />
+        <path d="M28 18 C38 50, 18 82, 34 126" fill="none" stroke="url(#tentCoral)" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-c">
+        <path d="M-56 14 C-56 -34, -32 -54, 0 -54 C32 -54, 56 -34, 56 14 C44 22, 26 16, 14 22 C4 26, -4 26, -14 22 C-26 16, -44 22, -56 14 Z" fill="url(#bellViolet)" stroke="#dec8ff" stroke-width="1.3" stroke-opacity="0.65" />
+        <ellipse cx="0" cy="-10" rx="22" ry="15" fill="url(#corePink)" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Jellyfish 4: Medium Aqua-Coral (Mid Right) -->
+  <g transform="translate(1155, 455) scale(0.68)" opacity="0.72">
+    <g class="swim-4">
+      <circle cx="0" cy="0" r="118" fill="url(#haloAqua)" />
+      <g class="tent tent-a">
+        <path d="M-30 18 C-40 52, -18 86, -34 134" fill="none" stroke="url(#tentAqua)" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M-6 22 C-14 58, 6 94, -8 148" fill="none" stroke="url(#tentCoral)" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M18 20 C28 54, 8 88, 22 138" fill="none" stroke="url(#tentViolet)" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-a">
+        <path d="M-58 14 C-58 -34, -32 -55, 0 -55 C32 -55, 58 -34, 58 14 C46 23, 28 16, 14 22 C4 26, -4 26, -14 22 C-28 16, -46 23, -58 14 Z" fill="url(#bellAqua)" stroke="#9afff6" stroke-width="1.2" stroke-opacity="0.62" />
+        <ellipse cx="0" cy="-8" rx="23" ry="15" fill="url(#corePink)" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Jellyfish 5: Soft Violet (Lower Left) -->
+  <g transform="translate(145, 610) scale(0.74)" opacity="0.62">
+    <g class="swim-5">
+      <circle cx="0" cy="0" r="115" fill="url(#haloViolet)" />
+      <g class="tent tent-b">
+        <path d="M-28 18 C-38 52, -16 86, -32 132" fill="none" stroke="url(#tentViolet)" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M2 22 C-6 58, 14 96, 0 144" fill="none" stroke="url(#tentAqua)" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M30 18 C40 50, 20 84, 34 128" fill="none" stroke="url(#tentCoral)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-b">
+        <path d="M-56 14 C-56 -34, -30 -54, 0 -54 C30 -54, 56 -34, 56 14 C44 22, 26 16, 14 22 C4 26, -4 26, -14 22 C-26 16, -44 22, -56 14 Z" fill="url(#bellViolet)" stroke="#dec8ff" stroke-width="1.2" stroke-opacity="0.6" />
+        <ellipse cx="0" cy="-8" rx="20" ry="14" fill="url(#coreAqua)" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Jellyfish 6: Tiny Distant Coral Medusa (Upper Right-Center) -->
+  <g transform="translate(1075, 145) scale(0.42)" opacity="0.64">
+    <g class="swim-6">
+      <circle cx="0" cy="0" r="110" fill="url(#haloCoral)" />
+      <g class="tent tent-c">
+        <path d="M-22 16 C-30 46, -12 76, -24 118" fill="none" stroke="url(#tentCoral)" stroke-width="2.8" stroke-linecap="round" />
+        <path d="M4 20 C-4 52, 14 84, 2 128" fill="none" stroke="url(#tentViolet)" stroke-width="3" stroke-linecap="round" />
+        <path d="M26 16 C34 46, 16 74, 28 112" fill="none" stroke="url(#tentAqua)" stroke-width="2.4" stroke-linecap="round" />
+      </g>
+      <g class="bell bell-c">
+        <path d="M-54 14 C-54 -32, -30 -52, 0 -52 C30 -52, 54 -32, 54 14 C42 22, 24 16, 12 22 C4 25, -4 25, -12 22 C-24 16, -42 22, -54 14 Z" fill="url(#bellCoral)" stroke="#ffc7e2" stroke-width="1.5" stroke-opacity="0.6" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Drifting Marine Snow — Layer 1 (foreground soft aqua/coral motes) -->
+  <g class="snow-1">
+    <circle cx="95" cy="180" r="2.2" fill="#bef8fd" opacity="0.8" />
+    <circle cx="340" cy="120" r="1.6" fill="#26e6d8" opacity="0.72" />
+    <circle cx="420" cy="390" r="2.6" fill="#ff85bc" opacity="0.58" />
+    <circle cx="590" cy="240" r="1.4" fill="#c49bff" opacity="0.68" />
+    <circle cx="710" cy="140" r="1.8" fill="#bef8fd" opacity="0.62" />
+    <circle cx="885" cy="220" r="1.5" fill="#26e6d8" opacity="0.55" />
+    <circle cx="990" cy="130" r="2.1" fill="#ff85bc" opacity="0.62" />
+    <circle cx="1180" cy="290" r="1.9" fill="#bef8fd" opacity="0.75" />
+    <circle cx="1290" cy="125" r="1.5" fill="#c49bff" opacity="0.7" />
+    <circle cx="1470" cy="380" r="2.8" fill="#26e6d8" opacity="0.66" />
+    <circle cx="1510" cy="190" r="1.6" fill="#ff85bc" opacity="0.72" />
+    <circle cx="290" cy="540" r="2.0" fill="#c49bff" opacity="0.56" />
+    <circle cx="1390" cy="570" r="2.1" fill="#bef8fd" opacity="0.62" />
+    <circle cx="85" cy="490" r="1.7" fill="#ff85bc" opacity="0.6" />
+  </g>
+
+  <!-- Drifting Marine Snow — Layer 2 (midwater particles) -->
+  <g class="snow-2">
+    <circle cx="160" cy="95" r="1.3" fill="#26e6d8" opacity="0.62" />
+    <circle cx="270" cy="420" r="1.8" fill="#bef8fd" opacity="0.55" />
+    <circle cx="480" cy="270" r="1.2" fill="#ff85bc" opacity="0.58" />
+    <circle cx="640" cy="310" r="1.4" fill="#c49bff" opacity="0.44" />
+    <circle cx="775" cy="185" r="1.1" fill="#bef8fd" opacity="0.5" />
+    <circle cx="930" cy="280" r="1.3" fill="#26e6d8" opacity="0.42" />
+    <circle cx="1040" cy="360" r="1.6" fill="#c49bff" opacity="0.48" />
+    <circle cx="1220" cy="195" r="1.4" fill="#ff85bc" opacity="0.6" />
+    <circle cx="1320" cy="430" r="1.7" fill="#26e6d8" opacity="0.55" />
+    <circle cx="1440" cy="115" r="1.3" fill="#bef8fd" opacity="0.64" />
+    <circle cx="1540" cy="490" r="1.9" fill="#c49bff" opacity="0.5" />
+    <circle cx="420" cy="610" r="1.5" fill="#26e6d8" opacity="0.4" />
+    <circle cx="1240" cy="620" r="1.4" fill="#ff85bc" opacity="0.42" />
+  </g>
+
+  <!-- Drifting Marine Snow — Layer 3 (deep subtle specks) -->
+  <g class="snow-3">
+    <circle cx="60" cy="310" r="1.1" fill="#c49bff" opacity="0.52" />
+    <circle cx="215" cy="680" r="1.4" fill="#bef8fd" opacity="0.4" />
+    <circle cx="370" cy="220" r="1.0" fill="#26e6d8" opacity="0.5" />
+    <circle cx="535" cy="480" r="1.2" fill="#bef8fd" opacity="0.32" />
+    <circle cx="685" cy="90" r="1.3" fill="#ff85bc" opacity="0.46" />
+    <circle cx="820" cy="110" r="1.1" fill="#26e6d8" opacity="0.45" />
+    <circle cx="960" cy="430" r="1.1" fill="#c49bff" opacity="0.3" />
+    <circle cx="1115" cy="255" r="1.2" fill="#bef8fd" opacity="0.46" />
+    <circle cx="1275" cy="510" r="1.5" fill="#26e6d8" opacity="0.42" />
+    <circle cx="1415" cy="315" r="1.1" fill="#ff85bc" opacity="0.48" />
+    <circle cx="1555" cy="295" r="1.2" fill="#bef8fd" opacity="0.46" />
+    <circle cx="1495" cy="690" r="1.6" fill="#c49bff" opacity="0.36" />
+  </g>
+</svg>
